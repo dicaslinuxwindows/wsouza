@@ -1,40 +1,45 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Categories on Dicas Linux e Windows</title>
-    <link>https://info.wsouza.com.br/categories/</link>
-    <description>Recent content in Categories on Dicas Linux e Windows</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <lastBuildDate>Mon, 28 Apr 2025 00:15:08 -0300</lastBuildDate>
-    <atom:link href="https://info.wsouza.com.br/categories/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Artigos</title>
-      <link>https://info.wsouza.com.br/categories/artigos/</link>
-      <pubDate>Mon, 28 Apr 2025 00:15:08 -0300</pubDate>
-      <guid>https://info.wsouza.com.br/categories/artigos/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Educacional</title>
-      <link>https://info.wsouza.com.br/categories/educacional/</link>
-      <pubDate>Sun, 20 Apr 2025 00:02:48 -0300</pubDate>
-      <guid>https://info.wsouza.com.br/categories/educacional/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Dicas</title>
-      <link>https://info.wsouza.com.br/categories/dicas/</link>
-      <pubDate>Tue, 11 Jan 2022 23:20:06 -0300</pubDate>
-      <guid>https://info.wsouza.com.br/categories/dicas/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Tutoriais</title>
-      <link>https://info.wsouza.com.br/categories/tutoriais/</link>
-      <pubDate>Mon, 29 Mar 2021 23:51:00 -0300</pubDate>
-      <guid>https://info.wsouza.com.br/categories/tutoriais/</guid>
-      <description></description>
-    </item>
-  </channel>
+	<channel>
+		<title>Categories on Dicas Linux e Windows</title>
+		<link>https://info.wsouza.com.br/categories/</link>
+		<description>Recent content in Categories on Dicas Linux e Windows</description>
+		<generator>Hugo</generator>
+		<language>pt-br</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 28 Apr 2025 00:15:08 -0300</lastBuildDate>
+		
+			<atom:link href="https://info.wsouza.com.br/categories/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Artigos</title>
+				<link>https://info.wsouza.com.br/categories/artigos/</link>
+				<pubDate>Mon, 28 Apr 2025 00:15:08 -0300</pubDate>
+				<guid>https://info.wsouza.com.br/categories/artigos/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Educacional</title>
+				<link>https://info.wsouza.com.br/categories/educacional/</link>
+				<pubDate>Sun, 20 Apr 2025 00:02:48 -0300</pubDate>
+				<guid>https://info.wsouza.com.br/categories/educacional/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Dicas</title>
+				<link>https://info.wsouza.com.br/categories/dicas/</link>
+				<pubDate>Tue, 11 Jan 2022 23:20:06 -0300</pubDate>
+				<guid>https://info.wsouza.com.br/categories/dicas/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Tutoriais</title>
+				<link>https://info.wsouza.com.br/categories/tutoriais/</link>
+				<pubDate>Mon, 29 Mar 2021 23:51:00 -0300</pubDate>
+				<guid>https://info.wsouza.com.br/categories/tutoriais/</guid>
+				<description></description>
+			</item>
+	</channel>
 </rss>

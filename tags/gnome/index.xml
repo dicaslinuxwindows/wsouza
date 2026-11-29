@@ -1,26 +1,31 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>GNOME on Dicas Linux e Windows</title>
-    <link>https://info.wsouza.com.br/tags/gnome/</link>
-    <description>Recent content in GNOME on Dicas Linux e Windows</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <lastBuildDate>Thu, 01 Apr 2021 19:43:00 -0300</lastBuildDate>
-    <atom:link href="https://info.wsouza.com.br/tags/gnome/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Primeiras impressões sobre o GNOME 40</title>
-      <link>https://info.wsouza.com.br/2021/04/primeiras-impressoes-sobre-o-gnome-40.html</link>
-      <pubDate>Thu, 01 Apr 2021 19:43:00 -0300</pubDate>
-      <guid>https://info.wsouza.com.br/2021/04/primeiras-impressoes-sobre-o-gnome-40.html</guid>
-      <description>&lt;p&gt;Nos últimos dias foi lançada a versão 40 do GNOME. Veja nesta matéria as primeiras impressões de seu uso no Fedora 34, um dos primeiros sistemas a receber esta nova versão.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Gnome 3.38 é lançado</title>
-      <link>https://info.wsouza.com.br/2020/09/gnome-338-e-lancado.html</link>
-      <pubDate>Fri, 18 Sep 2020 21:25:00 -0300</pubDate>
-      <guid>https://info.wsouza.com.br/2020/09/gnome-338-e-lancado.html</guid>
-      <description>O Gnome 3.38 foi lançado no dia 16 de setembro. Veja na matéria a seguir quais recursos, melhorias e novidades foram apresentados nesta nova versão.&#xA;O GNOME é um ambiente de trabalho (também chamado de interface gráfica, ambiente gráfico&amp;hellip;) para sistemas baseados em Linux. É supervisionado pela fundação GNOME e mantido por uma comunidade de desenvolvedores trabalham voluntariamente ou são funcionários de grandes empresas da área de tecnologia.&#xA;O GNOME foi lançado em 1999 e a partir da versão 3, passou a ser chamado de GNOME Shell e trouxe mudanças significativas em relação à versão anterior.</description>
-    </item>
-  </channel>
+	<channel>
+		<title>GNOME on Dicas Linux e Windows</title>
+		<link>https://info.wsouza.com.br/tags/gnome/</link>
+		<description>Recent content in GNOME on Dicas Linux e Windows</description>
+		<generator>Hugo</generator>
+		<language>pt-br</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 01 Apr 2021 19:43:00 -0300</lastBuildDate>
+		
+			<atom:link href="https://info.wsouza.com.br/tags/gnome/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Primeiras impressões sobre o GNOME 40</title>
+				<link>https://info.wsouza.com.br/2021/04/primeiras-impressoes-sobre-o-gnome-40.html</link>
+				<pubDate>Thu, 01 Apr 2021 19:43:00 -0300</pubDate>
+				<guid>https://info.wsouza.com.br/2021/04/primeiras-impressoes-sobre-o-gnome-40.html</guid>
+				<description>&lt;p&gt;Nos últimos dias foi lançada a versão 40 do GNOME. Veja nesta matéria as primeiras impressões de seu uso no Fedora 34, um dos primeiros sistemas a receber esta nova versão.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Gnome 3.38 é lançado</title>
+				<link>https://info.wsouza.com.br/2020/09/gnome-338-e-lancado.html</link>
+				<pubDate>Fri, 18 Sep 2020 21:25:00 -0300</pubDate>
+				<guid>https://info.wsouza.com.br/2020/09/gnome-338-e-lancado.html</guid>
+				<description>&lt;p&gt;O Gnome 3.38 foi lançado no dia 16 de setembro. Veja na matéria a seguir quais recursos, melhorias e novidades foram apresentados nesta nova versão.&lt;/p&gt;&#xA;&lt;p&gt;O GNOME é um ambiente de trabalho &lt;em&gt;(também chamado de interface gráfica, ambiente gráfico&amp;hellip;)&lt;/em&gt; para sistemas baseados em Linux. É supervisionado pela fundação GNOME e mantido por uma comunidade de desenvolvedores trabalham voluntariamente ou são funcionários de grandes empresas da área de tecnologia.&lt;br&gt;&#xA;O GNOME foi lançado em 1999 e a partir da versão 3, passou a ser chamado de GNOME Shell e trouxe mudanças significativas em relação à versão anterior.&lt;br&gt;&#xA;Fonte: &lt;a href=&#34;https://pt.wikipedia.org/wiki/GNOME&#34;&gt;Wikipedia&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>
